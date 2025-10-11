@@ -1,10 +1,10 @@
-User Story 2
+# User Story 2
 
-1.6 Giới thiệu Laravel
+## 1.6 Giới thiệu Laravel
 
 Laravel là một trong những framework PHP phổ biến nhất hiện nay, được phát triển theo mô hình MVC (Model – View – Controller). Laravel mang đến một cách tiếp cận đơn giản và dễ dàng để xây dựng các ứng dụng web phức tạp.
 
-Ưu điểm nổi bật:
+### Ưu điểm nổi bật:
 
 Cú pháp rõ ràng, dễ đọc, dễ bảo trì: Laravel sử dụng cú pháp gần gũi với ngôn ngữ PHP thông thường, giúp các lập trình viên dễ dàng làm quen và duy trì mã nguồn.
 
@@ -19,7 +19,7 @@ Nhiều gói mở rộng: Laravel hỗ trợ nhiều gói mở rộng để dễ
 Ứng dụng trong các dự án:
 Trong các dự án thương mại điện tử, Laravel được sử dụng để xây dựng hệ thống quản lý người dùng, sản phẩm, giỏ hàng và đơn hàng một cách có tổ chức và dễ dàng mở rộng.
 
-1.7 Cài đặt môi trường phát triển Laravel
+## 1.7 Cài đặt môi trường phát triển Laravel
 Yêu cầu hệ thống:
 
 PHP: Phiên bản 8.0 trở lên.
@@ -30,14 +30,13 @@ Cơ sở dữ liệu: MySQL hoặc PostgreSQL.
 
 Web server: Apache hoặc Nginx.
 
-Các bước cài đặt:
+**Các bước cài đặt:**
 
 Cài Composer:
 
-Truy cập vào getcomposer.org
- để tải và cài đặt Composer.
+Truy cập vào getcomposer.org để tải và cài đặt Composer.
 
-Tạo dự án Laravel mới:
+**Tạo dự án Laravel mới:**
 
 Mở terminal và chạy lệnh sau để tạo một dự án Laravel mới:
 
@@ -55,24 +54,24 @@ php artisan serve
 Cấu hình kết nối database:
 
 Mở file .env trong thư mục gốc của dự án và cấu hình kết nối cơ sở dữ liệu:
-
+<pre>
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=ecommerce
 DB_USERNAME=root
 DB_PASSWORD=
-
+</pre>
 
 Sau khi hoàn thành các bước trên, bạn có thể truy cập ứng dụng Laravel của mình qua địa chỉ http://127.0.0.1:8000.
 
-1.8 Cấu trúc code Laravel
+## 1.8 Cấu trúc code Laravel
 
 Cấu trúc thư mục của một ứng dụng Laravel được tổ chức một cách khoa học và dễ hiểu. Dưới đây là một ví dụ về cấu trúc thư mục trong dự án Laravel:
-
+<pre>
 ecommerce/
 │
-├── app/                
+├── app/             
 │   ├── Http/           # Controllers, Middleware
 │   └── Models/         # Các model đại diện cho bảng trong DB
 │
@@ -87,3 +86,5 @@ ecommerce/
 ├── storage/            # Log, cache, file upload
 ├── tests/              # Unit test
 └── vendor/             # Thư viện cài bằng Composer
+
+</pre>
