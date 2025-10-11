@@ -6,50 +6,50 @@ Laravel là một trong những framework PHP phổ biến nhất hiện nay, đ
 
 ### Ưu điểm nổi bật:
 
-Cú pháp rõ ràng, dễ đọc, dễ bảo trì: Laravel sử dụng cú pháp gần gũi với ngôn ngữ PHP thông thường, giúp các lập trình viên dễ dàng làm quen và duy trì mã nguồn.
+-Cú pháp rõ ràng, dễ đọc, dễ bảo trì: Laravel sử dụng cú pháp gần gũi với ngôn ngữ PHP thông thường, giúp các lập trình viên dễ dàng làm quen và duy trì mã nguồn.
 
-Tích hợp sẵn các tính năng quan trọng: Laravel cung cấp các tính năng tích hợp mạnh mẽ như Authentication (Xác thực người dùng), Routing (Định tuyến), Eloquent ORM (Object Relational Mapping), Migration (Di chuyển cơ sở dữ liệu), Middleware (Lớp xử lý trung gian).
+-Tích hợp sẵn các tính năng quan trọng: Laravel cung cấp các tính năng tích hợp mạnh mẽ như Authentication (Xác thực người dùng), Routing (Định tuyến), Eloquent ORM (Object Relational Mapping), Migration (Di chuyển cơ sở dữ liệu), Middleware (Lớp xử lý trung gian).
 
-Hệ sinh thái phong phú: Laravel có một hệ sinh thái lớn bao gồm các công cụ như Laravel Forge (quản lý server), Nova (quản lý admin panel), và Vapor (hệ thống hosting cho Laravel).
+-Hệ sinh thái phong phú: Laravel có một hệ sinh thái lớn bao gồm các công cụ như Laravel Forge (quản lý server), Nova (quản lý admin panel), và Vapor (hệ thống hosting cho Laravel).
 
-Cộng đồng lớn và tài liệu phong phú: Với cộng đồng lớn và nhiều tài liệu sẵn có, Laravel giúp lập trình viên có thể dễ dàng tìm kiếm sự hỗ trợ khi gặp khó khăn.
+-Cộng đồng lớn và tài liệu phong phú: Với cộng đồng lớn và nhiều tài liệu sẵn có, Laravel giúp lập trình viên có thể dễ dàng tìm kiếm sự hỗ trợ khi gặp khó khăn.
 
-Nhiều gói mở rộng: Laravel hỗ trợ nhiều gói mở rộng để dễ dàng mở rộng và tối ưu hóa ứng dụng, tiết kiệm thời gian và công sức phát triển.
+-Nhiều gói mở rộng: Laravel hỗ trợ nhiều gói mở rộng để dễ dàng mở rộng và tối ưu hóa ứng dụng, tiết kiệm thời gian và công sức phát triển.
 
 Ứng dụng trong các dự án:
-Trong các dự án thương mại điện tử, Laravel được sử dụng để xây dựng hệ thống quản lý người dùng, sản phẩm, giỏ hàng và đơn hàng một cách có tổ chức và dễ dàng mở rộng.
+-Trong các dự án thương mại điện tử, Laravel được sử dụng để xây dựng hệ thống quản lý người dùng, sản phẩm, giỏ hàng và đơn hàng một cách có tổ chức và dễ dàng mở rộng.
 
 ## 1.7 Cài đặt môi trường phát triển Laravel
 Yêu cầu hệ thống:
 
-PHP: Phiên bản 8.0 trở lên.
+-PHP: Phiên bản 8.0 trở lên.
 
-Composer: Công cụ quản lý thư viện PHP.
+-Composer: Công cụ quản lý thư viện PHP.
 
-Cơ sở dữ liệu: MySQL hoặc PostgreSQL.
+-Cơ sở dữ liệu: MySQL hoặc PostgreSQL.
 
-Web server: Apache hoặc Nginx.
+-Web server: Apache hoặc Nginx.
 
 **Các bước cài đặt:**
 
-Cài Composer:
+-Cài Composer:
 
-Truy cập vào getcomposer.org để tải và cài đặt Composer.
+-Truy cập vào getcomposer.org để tải và cài đặt Composer.
 
 **Tạo dự án Laravel mới:**
 
 Mở terminal và chạy lệnh sau để tạo một dự án Laravel mới:
-
+<pre>
 composer create-project laravel/laravel ecommerce
 
-
+</pre>
 Chạy server phát triển:
 
 Di chuyển vào thư mục dự án và chạy server phát triển:
-
+<pre>
 cd ecommerce
 php artisan serve
-
+</pre>
 
 Cấu hình kết nối database:
 
