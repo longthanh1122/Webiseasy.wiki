@@ -1,4 +1,4 @@
-# User Story 2
+## User Story 2
 
 ## 1.6 Giới thiệu Laravel
 
@@ -18,6 +18,8 @@ Laravel là một trong những framework PHP phổ biến nhất hiện nay, đ
 
 Ứng dụng trong các dự án:
 -Trong các dự án thương mại điện tử, Laravel được sử dụng để xây dựng hệ thống quản lý người dùng, sản phẩm, giỏ hàng và đơn hàng một cách có tổ chức và dễ dàng mở rộng.
+
+## User Story 3
 
 ## 1.7 Cài đặt môi trường phát triển Laravel
 Yêu cầu hệ thống:
@@ -64,6 +66,8 @@ DB_PASSWORD=
 </pre>
 
 Sau khi hoàn thành các bước trên, bạn có thể truy cập ứng dụng Laravel của mình qua địa chỉ http://127.0.0.1:8000.
+
+## User Story 4
 
 ## 1.8 Cấu trúc code Laravel
 
