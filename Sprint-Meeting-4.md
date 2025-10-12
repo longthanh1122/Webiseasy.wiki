@@ -135,3 +135,5 @@ View
 Route
 <pre>
 Route::get('/book', 'App\Http\Controllers\ThuVienController@book');
+</pre>
+
